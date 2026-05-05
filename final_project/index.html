@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leo Lu Portfolio | Home</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <div class="site-title">
+            <h1>Leo Lu</h1>
+            <p>Economics and Mathematics Student at NYU</p>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="leadership.html">Leadership</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-text">
+                <h2>Welcome to My Portfolio</h2>
+                <p>
+                    My name is Leo Lu. I am currently studying Economics and Mathematics at New York University.
+                    This website presents my academic background, project experience, leadership activities,
+                    and personal interests in a professional web format.
+                </p>
+
+                <button id="profileButton">Show Quick Profile</button>
+                <p id="profileResult" class="result-box">
+                    Click the button to see a short profile summary.
+                </p>
+            </div>
+
+            <div class="hero-image">
+                <img src="images/nyc.jpg"
+                     srcset="images/nyc.jpg 1x, images/nyc-2x.jpg 2x"
+                     width="420"
+                     height="300"
+                     alt="image of nyc">
+            </div>
+        </section>
+
+        <section class="two-column">
+            <article class="card">
+                <h2>About Me</h2>
+                <p>
+                    I am interested in economics, mathematics, business, leadership, and problem solving.
+                    Through my academic work and extracurricular activities, I have developed strong communication,
+                    organization, and teamwork skills.
+                </p>
+            </article>
+
+            <aside class="card highlight-card">
+                <h2>Quick Facts</h2>
+                <ul>
+                    <li>Junior student at New York University</li>
+                    <li>Major: Economics and Mathematics</li>
+                    <li>Interested in business and economics</li>
+                    <li>Languages: Mandarin Chinese and English</li>
+                </ul>
+            </aside>
+        </section>
+
+        <section class="media-section">
+            <h2><h2>Personal Interest: Piano</h2></h2>
+            <p>
+                Outside of academics, I practice piano as a personal interest and a way to relax.
+            </p>
+
+            <video controls width="600">
+                <source src="media/piano.mp4" type="video/mp4">
+                Your browser does not support the video element.
+            </video>
+        </section>
+
+        <section class="image-section">
+            <h2>Academic Environment - NYU</h2>
+            <img src="images/nyu.jpg"
+                 srcset="images/nyu.jpg 1x, images/nyu-2x.jpg 2x"
+                 width="600"
+                 height="350"
+                 alt="New York University or academic campus image">
+        </section>
+    </main>
+
+    <footer>
+    <p>&copy; 2026 Leo Lu. Portfolio Website.</p>
+    <p class="credit">Images and media used for educational purposes in a class project.</p>
+</footer>
+</body>
+</html>
